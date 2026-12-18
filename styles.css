@@ -10,7 +10,7 @@ button{cursor:pointer}
 .scroll{overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 header{background:repeating-radial-gradient(circle at 86% 135%,transparent 0 34px,rgb(141 188 196/.09) 34px 36px),#0E3640;color:#F3EBDC;position:relative;overflow:hidden}
-.mark{display:block;width:clamp(190px,26vw,260px);height:auto}
+.mark{overflow:visible;display:block;width:clamp(190px,26vw,260px);height:auto}
 .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:18px}
 .brand{display:flex;gap:14px;align-items:center}
 .logo{width:48px;height:48px;border-radius:14px;background:var(--sun);display:grid;place-items:center;flex:none;animation:bob 3s ease-in-out infinite}
@@ -176,7 +176,7 @@ main.wrap{padding-top:28px;padding-bottom:60px}
 .userbox button:hover{background:rgb(0 0 0/.3)}
 .ov.login{background:repeating-radial-gradient(circle at 50% 110%,transparent 0 34px,rgb(141 188 196/.09) 34px 36px),#0E3640;align-items:center;z-index:70;backdrop-filter:none}
 .login .dlg{width:min(100%,400px);display:grid;gap:14px;text-align:left}
-.lmark{display:block;width:230px;max-width:100%;height:auto;margin:4px 0 6px}
+.lmark{overflow:visible;display:block;width:230px;max-width:100%;height:auto;margin:4px 0 6px}
 .login h2{margin:0;font-size:34px}
 .login .sub{margin:0;color:var(--mut);font-size:15px}
 #l-msg{margin:0;color:var(--redt);font-size:14px;font-weight:600;min-height:1em}
